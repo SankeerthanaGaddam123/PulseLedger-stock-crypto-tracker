@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # PulseLedger — Real-Time Stock & Cryptocurrency Price Tracker
 
 A full-stack financial market dashboard tracking live equities and cryptocurrencies with interactive Plotly.js candlestick/line charts, technical indicators (**SMA 20**, **SMA 50**, **EMA 20**), WebSocket live price streaming, persistent watchlists, and real-time price alerts.
