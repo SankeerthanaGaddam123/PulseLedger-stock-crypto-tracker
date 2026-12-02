@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+yfinance==0.2.52
+pandas==2.2.3
+numpy==2.2.1
+httpx==0.28.1
+websockets==14.1
+sqlalchemy==2.0.37
+pydantic==2.10.5
+python-dotenv==1.0.1
+pymysql==1.1.1

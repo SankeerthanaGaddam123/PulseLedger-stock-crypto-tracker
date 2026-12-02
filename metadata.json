@@ -1,0 +1,6 @@
+{
+  "name": "PulseLedger — Real-Time Stock & Cryptocurrency Price Tracker",
+  "description": "Full-stack financial market dashboard tracking live stock and cryptocurrency prices, interactive candlestick charts, moving averages (SMA 20, SMA 50, EMA 20), watchlists, and real-time price alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
