@@ -123,4 +123,4 @@ The FastAPI backend uses SQLAlchemy in `backend/database.py`. To switch to MySQL
 =======
 # PulseLedger-stock-crypto-tracker
 PulseLedger is a real-time stock and cryptocurrency price tracking platform that provides live market updates, interactive charts, technical indicators, market analysis, and customizable price alerts. It helps users monitor financial markets, track stock and crypto performance, and make informed decisions through a unified dashboard.
->>>>>>> 91cfea1e7680463f2a51a2ba90d53cd5c66e6ca7
+
